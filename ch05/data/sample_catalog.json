@@ -1,0 +1,9 @@
+{
+  "source": "合成產品型錄 v1",
+  "as_of": "2026-11-14",
+  "products": [
+    {"product_id": "P01", "name": "青嶼協作", "features": ["文件搜尋", "任務通知", "CSV 匯出"], "scope": "合成示例"},
+    {"product_id": "P02", "name": "遠山工作台", "features": ["文件搜尋", "版本標記", "任務通知"], "scope": "合成示例"},
+    {"product_id": "P03", "name": "禾光專案", "features": ["報表匯出", "任務通知", "權限設定"], "scope": "合成示例"}
+  ]
+}

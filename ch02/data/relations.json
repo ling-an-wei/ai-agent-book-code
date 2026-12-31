@@ -1,0 +1,4 @@
+[
+  {"id":"R01","entity":"華東童裝","relation":"第一季銷售額","value":"950000 元","source_id":"K01"},
+  {"id":"R02","entity":"華東童裝","relation":"第二季銷售額","value":"1120000 元","source_id":"K02"}
+]

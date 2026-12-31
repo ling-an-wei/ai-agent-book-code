@@ -1,0 +1,65 @@
+[
+  {
+    "query": "華東童裝第二季銷售額是多少？",
+    "relevant": [
+      "K02"
+    ],
+    "answerable": true
+  },
+  {
+    "query": "華東童裝第一季營收為何？",
+    "relevant": [
+      "K01"
+    ],
+    "answerable": true
+  },
+  {
+    "query": "季度成長率如何計算？",
+    "relevant": [
+      "K03"
+    ],
+    "answerable": true
+  },
+  {
+    "query": "補貨前需要檢查什麼？",
+    "relevant": [
+      "K04"
+    ],
+    "answerable": true
+  },
+  {
+    "query": "華東童裝二季度賣了多少錢？",
+    "relevant": [
+      "K02"
+    ],
+    "answerable": true
+  },
+  {
+    "query": "若只有營收，能直接決定補貨數量嗎？",
+    "relevant": [
+      "K04",
+      "K05"
+    ],
+    "answerable": true
+  },
+  {
+    "query": "退款前要確認什麼？",
+    "relevant": [
+      "K06"
+    ],
+    "answerable": true
+  },
+  {
+    "query": "今年第二季比第一季多了多少？",
+    "relevant": [
+      "K01",
+      "K02"
+    ],
+    "answerable": true
+  },
+  {
+    "query": "華東童裝第三季銷售額是多少？",
+    "relevant": [],
+    "answerable": false
+  }
+]

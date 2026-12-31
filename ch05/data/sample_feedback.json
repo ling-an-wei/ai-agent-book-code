@@ -1,0 +1,12 @@
+[
+  {"feedback_id":"F01","respondent_id":"U01","channel":"客服","submitted_on":"2026-11-01","topic":"搜尋","sentiment":"負面","note":"套用篩選後找不到先前看過的文件"},
+  {"feedback_id":"F02","respondent_id":"U02","channel":"問卷","submitted_on":"2026-11-02","topic":"搜尋","sentiment":"負面","note":"搜尋結果缺少更新日期"},
+  {"feedback_id":"F03","respondent_id":"U03","channel":"訪談","submitted_on":"2026-11-03","topic":"匯出","sentiment":"中性","note":"希望匯出報表保留來源欄"},
+  {"feedback_id":"F04","respondent_id":"U04","channel":"客服","submitted_on":"2026-11-05","topic":"通知","sentiment":"正面","note":"待辦通知內容容易辨認"},
+  {"feedback_id":"F05","respondent_id":"U01","channel":"客服","submitted_on":"2026-11-08","topic":"搜尋","sentiment":"負面","note":"相同篩選條件再次查詢仍漏掉文件"},
+  {"feedback_id":"F06","respondent_id":"U05","channel":"問卷","submitted_on":"2026-11-09","topic":"價格","sentiment":"負面","note":"方案比較頁未列出計價單位"},
+  {"feedback_id":"F07","respondent_id":"U06","channel":"訪談","submitted_on":"2026-11-10","topic":"搜尋","sentiment":"正面","note":"輸入完整標題時可以找到文件"},
+  {"feedback_id":"F08","respondent_id":"U02","channel":"客服","submitted_on":"2026-11-11","topic":"匯出","sentiment":"負面","note":"匯出的欄位順序與畫面不同"},
+  {"feedback_id":"F09","respondent_id":"U07","channel":"問卷","submitted_on":"2026-11-12","topic":"搜尋","sentiment":"負面","note":"搜尋結果沒有標出文件版本"},
+  {"feedback_id":"F10","respondent_id":"U08","channel":"訪談","submitted_on":"2026-11-13","topic":"通知","sentiment":"中性","note":"希望通知可顯示截止日期"}
+]

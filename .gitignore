@@ -1,0 +1,12 @@
+**/.env
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.DS_Store
+**/*.sqlite3*
+**/output/
+**/outbox/
+**/logs/
+**/index/
+**/chartgen/charts/

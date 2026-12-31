@@ -1,0 +1,15 @@
+[project]
+name = "agent-book-ch01"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "mcp==1.10.1",
+  "matplotlib==3.10.3",
+  "httpx==0.28.1",
+  "python-dotenv==1.1.1",
+  "pydantic==2.11.7",
+  "pydantic-settings==2.10.1",
+]
+
+[tool.uv]
+package = false

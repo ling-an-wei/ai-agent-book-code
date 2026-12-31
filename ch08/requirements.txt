@@ -1,0 +1,6 @@
+mcp==1.10.1
+networkx==3.4.2
+radon==6.0.1
+pydantic==2.11.7
+pydantic-settings==2.10.1
+httpx==0.29.0
