@@ -9,7 +9,7 @@ from shared.report_generator import save_draft, structure_draft
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="分析本機 Python 程式碼；預設為合成樣本")
+    parser = argparse.ArgumentParser(description="分析本機 Python 程式碼；預設為本書的虛構商店範例專案")
     parser.add_argument("command", choices=["overview", "dependencies", "calls", "maintenance", "document"])
     parser.add_argument("--project", type=Path, default=SAMPLE)
     parser.add_argument("--output", type=Path, help="document 的輸出路徑；已存在時拒絕覆蓋")

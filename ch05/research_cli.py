@@ -12,7 +12,7 @@ from research import (
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="合成產品研究案例")
+    parser = argparse.ArgumentParser(description="虛構產品資料研究案例")
     parser.add_argument("--db", type=Path, default=Path(__file__).resolve().parent / "research.sqlite3")
     parser.add_argument("--json", action="store_true", help="以 JSON 輸出完整結果")
     sub = parser.add_subparsers(dest="action", required=True)

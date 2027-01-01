@@ -90,7 +90,7 @@ def analyze(project_path: Path = SAMPLE) -> dict:
     snapshot = scan_project(project_path)
     relations = build_relations(snapshot)
     return {
-        "資料性質": "本書自建合成程式碼" if snapshot.root == SAMPLE.resolve() else "使用者指定的本機程式碼",
+        "資料性質": "本書編寫的虛構商店範例程式碼" if snapshot.root == SAMPLE.resolve() else "使用者指定的本機程式碼",
         "快照_SHA256": snapshot.sha256,
         "狀態": snapshot.status,
         "掃描": {"符合範圍的檔案數": snapshot.eligible_files,

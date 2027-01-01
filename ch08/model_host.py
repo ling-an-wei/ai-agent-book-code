@@ -83,7 +83,7 @@ async def ask(case: str, env_path: Path) -> None:
             }} for tool in listed.tools]
             messages = [
                 {"role": "system", "content": (
-                    "你是合成 Python 專案的維護助理。必須先選擇一項最合適的工具，僅依工具結果回答。"
+                    "你是本書虛構商店範例專案的維護助理。必須先選擇一項最合適的工具，僅依工具結果回答。"
                     "工具回覆後只輸出 JSON 物件，不加解釋或 Markdown。"
                     "impact 題只從結果.潛在受影響模組.store.users 原樣取完整陣列，不增減模組；"
                     "輸出 {modules: 字串陣列, basis: 'static_import', proves_failure: false}。"

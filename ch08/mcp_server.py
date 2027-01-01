@@ -1,4 +1,4 @@
-"""公開固定合成樣本的五項唯讀工具；MCP Server 不是 Agent。"""
+"""公開分析本章虛構商店範例專案的五項唯讀工具；MCP Server 不是 Agent。"""
 
 from mcp.server.fastmcp import FastMCP
 
@@ -17,7 +17,7 @@ def _result(key: str) -> dict:
 
 @mcp.tool()
 def code_overview() -> dict:
-    """顯示合成 Python 樣本的掃描覆蓋、來源雜湊與模組清單。"""
+    """顯示虛構商店範例專案的掃描覆蓋、來源雜湊與模組清單。"""
     result = analyze()
     return {key: result[key] for key in ("快照_SHA256", "狀態", "掃描", "模組明細")}
 

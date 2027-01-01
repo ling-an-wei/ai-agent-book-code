@@ -1,6 +1,6 @@
 # 第 8 章：程式結構與維護提示
 
-本目錄提供虛構商店 Python 樣本、靜態分析、結構文件草稿與五項唯讀 MCP 工具。樣本不包含真實帳戶或企業程式碼。MCP Server 公開工具；是否讓模型選用工具，由 Host 決定。
+本目錄提供以虛構商店為情境的 Python 範例專案、靜態分析、結構文件草稿與五項唯讀 MCP 工具。範例專案不包含真實帳戶或企業程式碼。MCP Server 公開工具；是否讓模型選用工具，由 Host 決定。
 
 需要 Python 3.10 以上。於本目錄執行：
 
@@ -18,7 +18,7 @@ python3 -m venv .venv
 .venv/bin/python model_host.py calls --env .env
 ```
 
-`analysis_cli.py` 預設掃描 `examples/sample_project`。若要試自己的本機 Python 專案，可在命令後加 `--project /path/to/project`；命令列只讀原始碼，`document --output` 才會在指定路徑新建草稿，已有檔案時拒絕覆蓋。`mcp_server.py` 固定只掃描書中合成樣本，不接受 Host 傳入檔案路徑。服務啟動命令是 `.venv/bin/python mcp_server.py`，傳輸方式為 stdio。
+`analysis_cli.py` 預設掃描 `examples/sample_project`。若要試自己的本機 Python 專案，可在命令後加 `--project /path/to/project`；命令列只讀原始碼，`document --output` 才會在指定路徑新建草稿，已有檔案時拒絕覆蓋。`mcp_server.py` 固定只掃描本章的虛構商店範例專案，不接受 Host 傳入檔案路徑。服務啟動命令是 `.venv/bin/python mcp_server.py`，傳輸方式為 stdio。
 
 模型問答前，將 `.env.example` 複製成 `.env`，設定 `BASE_URL`、`API_KEY`、`MODEL_NAME`。服務需支援 OpenAI 相容的 Chat Completions 工具呼叫與 JSON 回答。`model_host.py` 讓模型從五項工具選一項，Host 真正呼叫 MCP 工具，再以工具結果精確核對模型回傳的模組集合或呼叫歧義。多列模組、漏列模組或把候選說成確定故障會報錯；模型結果仍須由維護者審核。密鑰只留在本機，勿將 `.env` 放入發行包。
 
