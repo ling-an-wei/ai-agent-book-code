@@ -16,3 +16,8 @@
 書中案例使用的銷售數字、任務紀錄、FAQ、回饋與工作簿，均為配合教學練習而編製的虛構資料，不對應真實企業或個人。
 
 需要模型服務的步驟，請複製該章的 `.env.example` 為 `.env`，填入自己的設定；不要提交金鑰或真實敏感資料。各章的安裝命令、執行順序與適用邊界見各自的說明文件。
+
+## 購買本書
+
+- 電子書（Kindle）：[Amazon](https://www.amazon.com/dp/B0HYSMRYD6)
+- 平裝紙本書：[Lulu Bookstore](https://www.lulu.com/shop/%E9%9F%8B%E7%91%8B/ai-agent-%E9%96%8B%E7%99%BC%E5%AF%A6%E6%88%B0/paperback/product-kvqzpgz.html)
